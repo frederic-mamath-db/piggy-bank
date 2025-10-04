@@ -5,6 +5,13 @@
 **Status**: Draft  
 **Input**: User description: "i want to build an application to provide visibility on my savings, investments and have a projection of how much i will have based on a given estimation per accounts. Each piggy bank will represent an account. Each piggy bank will have a monthly input flow. There will also be a sankey chart to represent the total earning, the budget splits and the brackets of spendings."
 
+## Clarifications
+
+### Session 2025-10-04
+- Q: What should be the default projection timeframe and what are the minimum/maximum limits users can set? → A: Default timeframe min: 1 year, max: 25 years
+- Q: Are there different types of piggy bank accounts that should have different characteristics or behaviors? → A: User-defined account types with custom growth rate settings
+- Q: How should the system calculate growth projections for accounts? → A: Simple percentage with monthly compounding
+
 ## User Scenarios & Testing
 
 ### Primary User Story
@@ -37,9 +44,9 @@ As a person managing my personal finances, I want to visualize my savings and in
 - **FR-010**: System MUST provide JSON export functionality for all financial data
 - **FR-011**: System MUST provide JSON import functionality with data validation
 - **FR-012**: System MUST calculate total portfolio value across all piggy banks
-- **FR-013**: System MUST allow users to set projection timeframes [NEEDS CLARIFICATION: default timeframe and max/min limits?]
-- **FR-014**: System MUST handle account types [NEEDS CLARIFICATION: are there different account types like savings vs investment with different growth rates?]
-- **FR-015**: System MUST support growth rate estimation per account [NEEDS CLARIFICATION: fixed rate, compound interest, or custom projections?]
+- **FR-013**: System MUST allow users to set projection timeframes with minimum 1 year and maximum 25 years
+- **FR-014**: System MUST allow users to create custom account types with user-defined names and growth rate settings
+- **FR-015**: System MUST calculate account projections using annual percentage rates with monthly compounding
 
 ### Key Entities
 - **Piggy Bank Account**: Represents a financial account with name, current balance, monthly contribution amount, account type, and growth rate estimation
@@ -60,7 +67,7 @@ As a person managing my personal finances, I want to visualize my savings and in
 - [x] All mandatory sections completed
 
 ### Requirement Completeness
-- [ ] No [NEEDS CLARIFICATION] markers remain (3 items need clarification)
+- [x] No [NEEDS CLARIFICATION] markers remain
 - [x] Requirements are testable and unambiguous  
 - [x] Success criteria are measurable
 - [x] Scope is clearly bounded
@@ -76,6 +83,4 @@ As a person managing my personal finances, I want to visualize my savings and in
 - [x] User scenarios defined
 - [x] Requirements generated
 - [x] Entities identified
-- [ ] Review checklist passed (pending clarifications)
-
----
+- [x] Review checklist passed

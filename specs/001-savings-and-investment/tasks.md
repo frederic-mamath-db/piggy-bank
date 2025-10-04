@@ -27,13 +27,13 @@
 
 ## Phase 3.2: Foundation & Schemas (TDD) ⚠️ MUST COMPLETE BEFORE 3.3
 **CRITICAL: These schemas and tests MUST be written and MUST PASS before ANY implementation**
-- [ ] T009 [P] Create PiggyBankAccount Zod schema in src/schemas/PiggyBankAccount.schema.ts
-- [ ] T010 [P] Create IncomeSource Zod schema in src/schemas/IncomeSource.schema.ts
-- [ ] T011 [P] Create SpendingCategory Zod schema in src/schemas/SpendingCategory.schema.ts
-- [ ] T012 [P] Create FinancialProjection Zod schema in src/schemas/FinancialProjection.schema.ts
-- [ ] T013 [P] Unit tests for all Zod schemas in tests/schemas/
-- [ ] T014 [P] Create Material UI theme configuration in src/theme/index.ts
-- [ ] T015 Material UI theme provider setup in src/App.tsx
+- [X] T009 [P] Create PiggyBankAccount Zod schema in src/schemas/PiggyBankAccount.schema.ts
+- [X] T010 [P] Create IncomeSource Zod schema in src/schemas/IncomeSource.schema.ts
+- [X] T011 [P] Create SpendingCategory Zod schema in src/schemas/SpendingCategory.schema.ts
+- [X] T012 [P] Create FinancialProjection Zod schema in src/schemas/FinancialProjection.schema.ts
+- [X] T013 [P] Unit tests for all Zod schemas in tests/schemas/
+- [X] T014 [P] Create Material UI theme configuration in src/theme/index.ts
+- [X] T015 Material UI theme provider setup in src/App.tsx
 
 ## Phase 3.3: Service Layer (ONLY after schemas are complete)
 **100% Unit Test Coverage Required for ALL Service Functions**

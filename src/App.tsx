@@ -1,34 +1,45 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { ThemeProvider } from '@mui/material/styles'
+import { CssBaseline, Container, Typography, Box, Card, CardContent } from '@mui/material'
+import { AccountBalance } from '@mui/icons-material'
+import theme from './theme'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <ThemeProvider theme={theme}>
+      <CssBaseline />
+      <Container maxWidth="md" sx={{ py: 4 }}>
+        <Box
+          display="flex"
+          flexDirection="column"
+          alignItems="center"
+          gap={3}
+        >
+          <Box display="flex" alignItems="center" gap={2}>
+            <AccountBalance color="primary" sx={{ fontSize: 40 }} />
+            <Typography variant="h1" color="primary" gutterBottom>
+              Piggy Bank
+            </Typography>
+          </Box>
+          
+          <Typography variant="h2" color="text.secondary" textAlign="center">
+            Personal Financial Tracking & Projection Dashboard
+          </Typography>
+          
+          <Card sx={{ maxWidth: 600, width: '100%', mt: 2 }}>
+            <CardContent>
+              <Typography variant="h6" gutterBottom>
+                Welcome to Your Financial Journey! 🐷💰
+              </Typography>
+              <Typography variant="body1" color="text.secondary">
+                This application will help you track your savings, manage piggy bank accounts, 
+                project future balances, and visualize your financial progress with beautiful 
+                charts and insights.
+              </Typography>
+            </CardContent>
+          </Card>
+        </Box>
+      </Container>
+    </ThemeProvider>
   )
 }
 

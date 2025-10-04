@@ -18,12 +18,12 @@
 ## Phase 3.1: Project Setup & Environment
 - [X] T001 Install Node.js, npm, and nvm in development environment
 - [X] T002 Create React + Vite project with TypeScript template
-- [ ] T003 Install core dependencies: React 18+, Material UI v5+, Zod for validation
-- [ ] T004 [P] Configure TypeScript strict mode in tsconfig.json
-- [ ] T005 [P] Configure ESLint and Prettier for code quality
-- [ ] T006 [P] Set up Vitest testing framework with React Testing Library
-- [ ] T007 Create basic project folder structure per implementation plan
-- [ ] T008 [P] Create simple "Hello World" page with Material UI theme integration
+- [X] T003 Install core dependencies: React 18+, Material UI v5+, Zod for validation
+- [X] T004 [P] Configure TypeScript strict mode in tsconfig.json
+- [X] T005 [P] Configure ESLint and Prettier for code quality
+- [X] T006 [P] Set up Vitest testing framework with React Testing Library
+- [X] T007 Create basic project folder structure per implementation plan
+- [X] T008 [P] Create simple "Hello World" page with Material UI theme integration
 
 ## Phase 3.2: Foundation & Schemas (TDD) ⚠️ MUST COMPLETE BEFORE 3.3
 **CRITICAL: These schemas and tests MUST be written and MUST PASS before ANY implementation**

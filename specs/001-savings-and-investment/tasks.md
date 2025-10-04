@@ -16,8 +16,8 @@
 - **Theme**: Material UI theme files in `src/theme/`
 
 ## Phase 3.1: Project Setup & Environment
-- [ ] T001 Install Node.js, npm, and nvm in development environment
-- [ ] T002 Create React + Vite project with TypeScript template
+- [X] T001 Install Node.js, npm, and nvm in development environment
+- [X] T002 Create React + Vite project with TypeScript template
 - [ ] T003 Install core dependencies: React 18+, Material UI v5+, Zod for validation
 - [ ] T004 [P] Configure TypeScript strict mode in tsconfig.json
 - [ ] T005 [P] Configure ESLint and Prettier for code quality

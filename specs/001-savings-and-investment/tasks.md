@@ -48,52 +48,53 @@
 - [X] T024 [P] Unit tests for IncomeSource service (100% coverage)
 - [X] T025 [P] Unit tests for SpendingCategory service (100% coverage)
 - [X] T026 [P] Unit tests for FinancialProjection service (100% coverage)
-- [🔄] T027 [P] Unit tests for DataPortability service (100% coverage) (Tests created, mocks need fixes)
+- [X] T027 [P] Unit tests for DataPortability service (100% coverage)
 
-## Phase 3.4: Core Components (Mobile-First)
-- [ ] T028 [P] PiggyBankCard component (mobile-first) in src/components/PiggyBankCard.tsx
-- [ ] T029 [P] PiggyBankForm component for create/edit in src/components/PiggyBankForm.tsx
-- [ ] T030 [P] IncomeSourceCard component in src/components/IncomeSourceCard.tsx
-- [ ] T031 [P] SpendingCategoryCard component in src/components/SpendingCategoryCard.tsx
-- [ ] T032 ProjectionChart component for balance projections in src/components/ProjectionChart.tsx
-- [ ] T033 [P] Component tests for PiggyBankCard with React Testing Library
-- [ ] T034 [P] Component tests for PiggyBankForm with form validation scenarios
-- [ ] T035 [P] Component tests for IncomeSourceCard
-- [ ] T036 [P] Component tests for SpendingCategoryCard
-- [ ] T037 [P] Component tests for ProjectionChart
+## Phase 3.4: Core Components (Mobile-First) with Storybook
+- [ ] T028 Install and configure Storybook for React with Material UI support
+- [ ] T029 [P] PiggyBankCard component (mobile-first) in src/components/PiggyBankCard.tsx
+- [ ] T030 [P] PiggyBankForm component for create/edit in src/components/PiggyBankForm.tsx
+- [ ] T031 [P] IncomeSourceCard component in src/components/IncomeSourceCard.tsx
+- [ ] T032 [P] SpendingCategoryCard component in src/components/SpendingCategoryCard.tsx
+- [ ] T033 ProjectionChart component for balance projections in src/components/ProjectionChart.tsx
+- [ ] T034 [P] Storybook story for PiggyBankCard with multiple states and responsive views
+- [ ] T035 [P] Storybook story for PiggyBankForm with form validation scenarios
+- [ ] T036 [P] Storybook story for IncomeSourceCard with various data states
+- [ ] T037 [P] Storybook story for SpendingCategoryCard with budget variance scenarios
+- [ ] T038 [P] Storybook story for ProjectionChart with different projection data
 
 ## Phase 3.5: Main Dashboard & Features
-- [ ] T038 Dashboard page component in src/features/dashboard/Dashboard.tsx
-- [ ] T039 AccountsManagement feature in src/features/accounts/AccountsManagement.tsx
-- [ ] T040 ProjectionsView feature in src/features/projections/ProjectionsView.tsx
-- [ ] T041 BudgetOverview feature in src/features/budget/BudgetOverview.tsx
-- [ ] T042 [P] Custom hooks for account management in src/hooks/useAccounts.ts
-- [ ] T043 [P] Custom hooks for projections in src/hooks/useProjections.ts
-- [ ] T044 [P] Custom hooks for budget data in src/hooks/useBudget.ts
+- [ ] T039 Dashboard page component in src/features/dashboard/Dashboard.tsx
+- [ ] T040 AccountsManagement feature in src/features/accounts/AccountsManagement.tsx
+- [ ] T041 ProjectionsView feature in src/features/projections/ProjectionsView.tsx
+- [ ] T042 BudgetOverview feature in src/features/budget/BudgetOverview.tsx
+- [ ] T043 [P] Custom hooks for account management in src/hooks/useAccounts.ts
+- [ ] T044 [P] Custom hooks for projections in src/hooks/useProjections.ts
+- [ ] T045 [P] Custom hooks for budget data in src/hooks/useBudget.ts
 
 ## Phase 3.6: Sankey Chart Visualization
-- [ ] T045 Install and configure Recharts library
-- [ ] T046 SankeyChart component for income/spending flow in src/components/SankeyChart.tsx
-- [ ] T047 SankeyChart data transformation utilities
-- [ ] T048 Integration of SankeyChart into BudgetOverview feature
-- [ ] T049 [P] Component tests for SankeyChart with mock data
+- [ ] T046 Install and configure Recharts library
+- [ ] T047 SankeyChart component for income/spending flow in src/components/SankeyChart.tsx
+- [ ] T048 SankeyChart data transformation utilities
+- [ ] T049 Integration of SankeyChart into BudgetOverview feature
+- [ ] T050 [P] Storybook story for SankeyChart with mock data and interactive controls
 
 ## Phase 3.7: Data Import/Export Features
-- [ ] T050 [P] ImportExportDialog component in src/components/ImportExportDialog.tsx
-- [ ] T051 JSON file download functionality with proper naming
-- [ ] T052 JSON file upload with validation and error handling
-- [ ] T053 Data migration utilities for schema version changes
-- [ ] T054 [P] Integration tests for complete import/export workflow
+- [ ] T051 [P] ImportExportDialog component in src/components/ImportExportDialog.tsx
+- [ ] T052 JSON file download functionality with proper naming
+- [ ] T053 JSON file upload with validation and error handling
+- [ ] T054 Data migration utilities for schema version changes
+- [ ] T055 [P] Storybook story for ImportExportDialog with various states
 
 ## Phase 3.8: Mobile Responsiveness & Polish
-- [ ] T055 [P] Responsive breakpoint testing for all components
-- [ ] T056 [P] Mobile touch interaction optimization
-- [ ] T057 [P] Desktop layout enhancements and multi-column layouts
-- [ ] T058 [P] Accessibility audit and ARIA attributes implementation
-- [ ] T059 [P] Performance optimization with React.memo, useMemo, useCallback
-- [ ] T060 Error boundary implementation in src/components/ErrorBoundary.tsx
-- [ ] T061 Loading states and skeleton components for better UX
-- [ ] T062 [P] Bundle size analysis and optimization
+- [ ] T056 [P] Responsive breakpoint testing for all components using Storybook viewport addon
+- [ ] T057 [P] Mobile touch interaction optimization
+- [ ] T058 [P] Desktop layout enhancements and multi-column layouts
+- [ ] T059 [P] Accessibility audit and ARIA attributes implementation
+- [ ] T060 [P] Performance optimization with React.memo, useMemo, useCallback
+- [ ] T061 Error boundary implementation in src/components/ErrorBoundary.tsx
+- [ ] T062 Loading states and skeleton components for better UX
+- [ ] T063 [P] Bundle size analysis and optimization
 
 ## Dependencies
 - Setup (T001-T008) before everything else

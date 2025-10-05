@@ -1,8 +1,8 @@
 import { localStorageManager, STORAGE_KEYS } from './LocalStorageManager.service'
-import { piggyBankAccountService } from './PiggyBankAccount.service'
-import { incomeSourceService } from './IncomeSource.service'
+import { PiggyBankAccountService } from './PiggyBankAccount.service'
+import { IncomeSourceService } from './IncomeSource.service'
 import { SpendingCategoryService } from './SpendingCategory.service'
-import { financialProjectionService } from './FinancialProjection.service'
+import { FinancialProjectionService } from './FinancialProjection.service'
 import {
   PiggyBankAccountSchema,
   type PiggyBankAccount,
@@ -76,15 +76,17 @@ export class DataPortabilityService {
    */
   async exportAllData(): Promise<ServiceResult<PiggyBankExportData>> {
     try {
-      // Get all data from services
+      // Get all data from services using singleton pattern
+      const piggyBankAccountService = PiggyBankAccountService.getInstance()
       const accountsResult = await piggyBankAccountService.getAll()
       if (!accountsResult.success) {
         return {
           success: false,
-          error: `Failed to export accounts: ${accountsResult.error}`
+          error: `Failed to export PiggyBank accounts: ${accountsResult.error}`
         }
       }
 
+      const incomeSourceService = IncomeSourceService.getInstance()
       const incomeSourcesResult = await incomeSourceService.getAll()
       if (!incomeSourcesResult.success) {
         return {
@@ -94,7 +96,7 @@ export class DataPortabilityService {
       }
 
       const spendingCategoryService = SpendingCategoryService.getInstance()
-      const spendingCategoriesResult = await spendingCategoryService.getAll()
+      const spendingCategoriesResult = spendingCategoryService.getAll()
       if (!spendingCategoriesResult.success) {
         return {
           success: false,
@@ -102,6 +104,7 @@ export class DataPortabilityService {
         }
       }
 
+      const financialProjectionService = FinancialProjectionService.getInstance()
       const projectionsResult = await financialProjectionService.getAllProjections()
       if (!projectionsResult.success) {
         return {
@@ -309,6 +312,9 @@ export class DataPortabilityService {
 
       // Import data
       const spendingCategoryService = SpendingCategoryService.getInstance()
+      const piggyBankAccountService = PiggyBankAccountService.getInstance()
+      const incomeSourceService = IncomeSourceService.getInstance()
+      const financialProjectionService = FinancialProjectionService.getInstance()
 
       // Import accounts
       for (const account of validAccounts) {
@@ -460,10 +466,14 @@ export class DataPortabilityService {
     lastExportDate?: string
   }>> {
     try {
+      const piggyBankAccountService = PiggyBankAccountService.getInstance()
+      const incomeSourceService = IncomeSourceService.getInstance()
+      const spendingCategoryService = SpendingCategoryService.getInstance()
+      const financialProjectionService = FinancialProjectionService.getInstance()
+      
       const accountsResult = await piggyBankAccountService.getAll()
       const incomeSourcesResult = await incomeSourceService.getAll()
-      const spendingCategoryService = SpendingCategoryService.getInstance()
-      const spendingCategoriesResult = await spendingCategoryService.getAll()
+      const spendingCategoriesResult = spendingCategoryService.getAll()
       const projectionsResult = await financialProjectionService.getAllProjections()
 
       const storageInfo = localStorageManager.getStorageInfo()
@@ -487,5 +497,5 @@ export class DataPortabilityService {
   }
 }
 
-// Create and export the singleton instance
+// Export singleton instance for convenience
 export const dataPortabilityService = DataPortabilityService.getInstance()

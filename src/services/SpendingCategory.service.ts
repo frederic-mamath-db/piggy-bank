@@ -442,3 +442,6 @@ export class SpendingCategoryService {
     }
   }
 }
+
+// Export singleton instance for convenience
+export const spendingCategoryService = SpendingCategoryService.getInstance()

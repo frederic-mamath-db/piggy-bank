@@ -55,12 +55,12 @@
 - [X] T029 [P] PiggyBankCard component (mobile-first) in src/components/PiggyBankCard.tsx
 - [X] T030 [P] PiggyBankForm component for create/edit in src/components/PiggyBankForm.tsx
 - [X] T031 [P] IncomeSourceCard component in src/components/IncomeSourceCard.tsx
-- [ ] T032 [P] SpendingCategoryCard component in src/components/SpendingCategoryCard.tsx
+- [X] T032 [P] SpendingCategoryCard component in src/components/SpendingCategoryCard.tsx
 - [ ] T033 ProjectionChart component for balance projections in src/components/ProjectionChart.tsx
 - [X] T034 [P] Storybook story for PiggyBankCard with multiple states and responsive views
 - [X] T035 [P] Storybook story for PiggyBankForm with form validation scenarios
 - [X] T036 [P] Storybook story for IncomeSourceCard with various data states
-- [ ] T037 [P] Storybook story for SpendingCategoryCard with budget variance scenarios
+- [X] T037 [P] Storybook story for SpendingCategoryCard with budget variance scenarios
 - [ ] T038 [P] Storybook story for ProjectionChart with different projection data
 
 ## Phase 3.5: Main Dashboard & Features

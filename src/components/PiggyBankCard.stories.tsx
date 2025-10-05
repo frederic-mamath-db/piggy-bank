@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react'
-import { action } from '@storybook/addon-actions'
 import { PiggyBankCard } from '../components/PiggyBankCard'
 import type { PiggyBankAccount } from '../schemas/PiggyBankAccount.schema'
 
@@ -104,15 +103,12 @@ const meta: Meta<typeof PiggyBankCard> = {
     },
     onEdit: {
       description: 'Callback when edit button is clicked',
-      action: 'edit',
     },
     onDelete: {
       description: 'Callback when delete button is clicked',
-      action: 'delete',
     },
     onViewDetails: {
       description: 'Callback when view details button is clicked',
-      action: 'view details',
     },
   },
   args: {
@@ -121,9 +117,9 @@ const meta: Meta<typeof PiggyBankCard> = {
     showActions: true,
     loading: false,
     elevation: 2,
-    onEdit: action('edit'),
-    onDelete: action('delete'),
-    onViewDetails: action('view details'),
+    onEdit: (account) => console.log('Edit clicked:', account.name),
+    onDelete: (account) => console.log('Delete clicked:', account.name),
+    onViewDetails: (account) => console.log('View details clicked:', account.name),
   },
 }
 

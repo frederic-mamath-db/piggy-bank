@@ -25,10 +25,13 @@ export const IncomeSourceUpdateSchema = IncomeSourceSchema.partial().extend({
 export type IncomeSourceUpdate = z.infer<typeof IncomeSourceUpdateSchema>
 
 // Creation schema (without id, createdAt, updatedAt - these will be generated)
+// isActive is optional and defaults to true
 export const IncomeSourceCreateSchema = IncomeSourceSchema.omit({
   id: true,
   createdAt: true,
   updatedAt: true,
+}).extend({
+  isActive: z.boolean().optional().default(true),
 }).strict()
 
 export type IncomeSourceCreate = z.infer<typeof IncomeSourceCreateSchema>

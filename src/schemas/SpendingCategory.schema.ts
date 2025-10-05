@@ -30,13 +30,18 @@ export const SpendingCategoryUpdateSchema = SpendingCategorySchema.partial().ext
 export type SpendingCategoryUpdate = z.infer<typeof SpendingCategoryUpdateSchema>
 
 // Creation schema (without id, createdAt, updatedAt - these will be generated)
-export const SpendingCategoryCreateSchema = SpendingCategorySchema.omit({
+// isActive defaults to true, actualAmount is optional
+const SpendingCategoryCreateBaseSchema = SpendingCategorySchema.omit({
   id: true,
   createdAt: true,
   updatedAt: true,
+}).extend({
+  isActive: z.boolean().optional().default(true),
 }).strict()
 
-export type SpendingCategoryCreate = z.infer<typeof SpendingCategoryCreateSchema>
+export const SpendingCategoryCreateSchema = SpendingCategoryCreateBaseSchema
+
+export type SpendingCategoryCreate = z.input<typeof SpendingCategoryCreateSchema>
 
 // Validation helper functions
 export const validateSpendingCategory = (data: unknown): SpendingCategory => {

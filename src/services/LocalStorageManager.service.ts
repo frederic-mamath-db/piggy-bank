@@ -15,6 +15,7 @@ export interface StorageKeys {
   ACCOUNTS: 'piggy-bank:accounts'
   INCOME_SOURCES: 'piggy-bank:income-sources'
   SPENDING_CATEGORIES: 'piggy-bank:spending-categories'
+  PROJECTIONS: 'piggy-bank:projections'
   SCHEMA_VERSION: 'piggy-bank:schema-version'
 }
 
@@ -22,6 +23,7 @@ export const STORAGE_KEYS: StorageKeys = {
   ACCOUNTS: 'piggy-bank:accounts',
   INCOME_SOURCES: 'piggy-bank:income-sources',
   SPENDING_CATEGORIES: 'piggy-bank:spending-categories',
+  PROJECTIONS: 'piggy-bank:projections',
   SCHEMA_VERSION: 'piggy-bank:schema-version',
 } as const
 

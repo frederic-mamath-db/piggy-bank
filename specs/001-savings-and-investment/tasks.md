@@ -39,16 +39,16 @@
 **100% Unit Test Coverage Required for ALL Service Functions**
 - [X] T016 [P] LocalStorageManager service in src/services/LocalStorageManager.service.ts
 - [X] T017 [P] PiggyBankAccount service in src/services/PiggyBankAccount.service.ts
-- [ ] T018 [P] IncomeSource service in src/services/IncomeSource.service.ts
-- [ ] T019 [P] SpendingCategory service in src/services/SpendingCategory.service.ts
-- [ ] T020 FinancialProjection service with compound interest calculations in src/services/FinancialProjection.service.ts
-- [ ] T021 DataPortability service for JSON import/export in src/services/DataPortability.service.ts
+- [X] T018 [P] IncomeSource service in src/services/IncomeSource.service.ts
+- [X] T019 [P] SpendingCategory service in src/services/SpendingCategory.service.ts
+- [X] T020 FinancialProjection service with compound interest calculations in src/services/FinancialProjection.service.ts
+- [🔄] T021 DataPortability service for JSON import/export in src/services/DataPortability.service.ts (Implementation complete, tests need fixes)
 - [X] T022 [P] Unit tests for LocalStorageManager service (100% coverage)
 - [X] T023 [P] Unit tests for PiggyBankAccount service (100% coverage)
-- [ ] T024 [P] Unit tests for IncomeSource service (100% coverage)
-- [ ] T025 [P] Unit tests for SpendingCategory service (100% coverage)
-- [ ] T026 [P] Unit tests for FinancialProjection service (100% coverage)
-- [ ] T027 [P] Unit tests for DataPortability service (100% coverage)
+- [X] T024 [P] Unit tests for IncomeSource service (100% coverage)
+- [X] T025 [P] Unit tests for SpendingCategory service (100% coverage)
+- [X] T026 [P] Unit tests for FinancialProjection service (100% coverage)
+- [🔄] T027 [P] Unit tests for DataPortability service (100% coverage) (Tests created, mocks need fixes)
 
 ## Phase 3.4: Core Components (Mobile-First)
 - [ ] T028 [P] PiggyBankCard component (mobile-first) in src/components/PiggyBankCard.tsx

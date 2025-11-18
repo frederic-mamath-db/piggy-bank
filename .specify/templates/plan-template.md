@@ -34,20 +34,26 @@
 [Extract from feature spec: primary requirement + technical approach from research]
 
 ## Technical Context
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
-**Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [single/web/mobile - determines source structure]  
-**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
-**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
-**Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
+**Language/Version**: TypeScript 5.0+ with strict mode enabled  
+**Primary Dependencies**: React 18+, Material UI v5+, Vite 4+, Zod for validation  
+**Storage**: Browser localStorage exclusively (no external databases or APIs)  
+**Testing**: Vitest, React Testing Library, @testing-library/jest-dom  
+**Target Platform**: Modern web browsers (Chrome 90+, Firefox 88+, Safari 14+)
+**Project Type**: web - React frontend application  
+**Performance Goals**: [domain-specific, e.g., <3s initial load, <100ms UI interactions, 90+ Lighthouse score or NEEDS CLARIFICATION]  
+**Constraints**: [domain-specific, e.g., <5MB bundle size, offline-capable, mobile-responsive or NEEDS CLARIFICATION]  
+**Scale/Scope**: [domain-specific, e.g., 10k users, 50 components, 20 features or NEEDS CLARIFICATION]
 
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Human-Readable Code**: All naming conventions MUST be self-documenting. No abbreviations or cryptic names.
+**Functional Programming**: Components and logic MUST be implemented as pure functions with isolated side effects.
+**TypeScript Strict Mode**: All code MUST compile with strict TypeScript. No `any` types without justification.
+**Material UI Theme-First**: All styling MUST use MUI theme system. No direct CSS classes except edge cases.
+**Component Purity**: React components MUST be pure functions. Business logic extracted to hooks/utilities.
+**Local Storage-First**: All data MUST be stored in localStorage only. No external databases or server storage.
+**Data Portability**: All data MUST support JSON export/import with Zod schema validation.
 
 ## Project Structure
 
@@ -66,47 +72,39 @@ specs/[###-feature]/
 <!--
   ACTION REQUIRED: Replace the placeholder tree below with the concrete layout
   for this feature. Delete unused options and expand the chosen structure with
-  real paths (e.g., apps/admin, packages/something). The delivered plan must
+  real paths (e.g., features/dashboard, components/common). The delivered plan must
   not include Option labels.
 -->
 ```
-# [REMOVE IF UNUSED] Option 1: Single project (DEFAULT)
+# React + Vite Application Structure
 src/
-├── models/
-├── services/
-├── cli/
-└── lib/
+├── components/          # Reusable UI components
+│   ├── common/         # Shared components (Button, Input, etc.)
+│   └── [feature]/      # Feature-specific components
+├── features/           # Feature modules (organized by domain)
+│   └── [feature-name]/
+│       ├── components/ # Feature components
+│       ├── hooks/      # Custom hooks
+│       ├── types/      # TypeScript types
+│       └── utils/      # Feature utilities
+├── hooks/              # Global custom hooks
+├── schemas/            # Zod validation schemas
+├── storage/            # localStorage utilities and data management
+├── theme/              # Material UI theme configuration
+├── types/              # Global TypeScript types
+├── utils/              # Global utility functions
+└── App.tsx             # Root application component
 
 tests/
-├── contract/
-├── integration/
-└── unit/
+├── components/         # Component tests
+├── features/           # Feature tests
+├── integration/        # Integration tests
+├── utils/              # Utility tests
+└── setup.ts            # Test configuration
 
-# [REMOVE IF UNUSED] Option 2: Web application (when "frontend" + "backend" detected)
-backend/
-├── src/
-│   ├── models/
-│   ├── services/
-│   └── api/
-└── tests/
-
-frontend/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   └── services/
-└── tests/
-
-# [REMOVE IF UNUSED] Option 3: Mobile + API (when "iOS/Android" detected)
-api/
-└── [same as backend above]
-
-ios/ or android/
-└── [platform-specific structure: feature modules, UI flows, platform tests]
 ```
 
-**Structure Decision**: [Document the selected structure and reference the real
-directories captured above]
+**Structure Decision**: React + Vite application using feature-based organization with Material UI theme system. Components are organized by domain with clear separation between shared and feature-specific code.
 
 ## Phase 0: Outline & Research
 1. **Extract unknowns from Technical Context** above:
@@ -216,4 +214,4 @@ directories captured above]
 - [ ] Complexity deviations documented
 
 ---
-*Based on Constitution v2.1.1 - See `/memory/constitution.md`*
+*Based on Constitution v1.1.0 - See `/memory/constitution.md`*
